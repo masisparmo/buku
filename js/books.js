@@ -8,6 +8,34 @@
 
 const books = [
   {
+    "googlePlayId": "Ik01EgAAQBAJ",
+    "googlePlayUrl": "https://play.google.com/store/books/details?id=Ik01EgAAQBAJ",
+    "lynkUrl": "",
+    "title": "Paket Lengkap Worksheet &amp; LKPD Kelas 1 SD",
+    "subtitle": "Kurikulum Merdeka 3-in-1: Matematika, Bahasa Indonesia &amp; Pendidikan Pancasila + Kunci Jawaban",
+    "author": "Isparmo",
+    "pages": 133,
+    "year": 2026,
+    "publication": "Desember 2026",
+    "category": "AI & Teknologi",
+    "publisher": "KAIS (Komunitas AI untuk Semua)",
+    "featured": false,
+    "priceType": "free",
+    "status": "FREE",
+    "resume": "Paket Lengkap Worksheet & LKPD Kelas 1 SD adalah buku latihan 3-in-1 dari seri Belajar bersama Moci yang menyatukan tiga mata pelajaran inti Kelas 1 SD Kurikulum Merdeka untuk Semester 1 dan Semester 2 dalam satu bundel siap cetak. Isi buku (133 halaman, 20 bab): - Matematika (8 bab): membilang sampai 10 dan 20, penjumlahan dan pengurangan, mengenal bentuk, mengukur panjang benda, dan mengenal diagram. - Bahasa Indonesia (8 bab): Bunyi Apa?, Ayo Bermain!, Awas Kuman!, Aku Bisa!, Teman Baru, Berbeda Itu Tak Apa, Aku Ingin, dan Di Sekitar Rumah. - Pendidikan Pancasila (4 bab): Aku Cinta Pancasila, Aku Anak yang Patuh Aturan, Ayo Mengenal Indonesia, dan Aku Suka Bergotong Royong. - Kunci Jawaban terpisah di akhir setiap mata pelajaran. Keunggulan: - Urutan bab selaras dengan buku teks resmi Kurikulum Merdeka. - Teks besar 16 pt yang lapang dan ramah mata untuk anak usia 6-7 tahun. - Eco-Print A4 hemat tinta dengan latar putih bersih, bisa dicetak per bab sesuai jadwal sekolah. - Memudahkan orang tua dan guru mendampingi anak belajar di rumah maupun di kelas. Selamat belajar berhitung, membaca, dan menumbuhkan karakter Pancasila bersama Moci!",
+    "tags": [
+      "AI & Teknologi",
+      "Buku Isparmo",
+      "Google Play Books"
+    ],
+    "audience": [
+      "Pembaca Umum",
+      "Profesional"
+    ],
+    "cover": "images/covers/paket-lengkap-worksheet-amp-lkpd-kelas-1-sd.webp",
+    "id": "paket-lengkap-worksheet-amp-lkpd-kelas-1-sd"
+  },
+  {
     "id": "first-aid-when-stress-strikes",
     "googlePlayId": "nGIzEgAAQBAJ",
     "googlePlayUrl": "https://play.google.com/store/books/details?id=nGIzEgAAQBAJ",
