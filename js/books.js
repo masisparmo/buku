@@ -8,6 +8,34 @@
 
 const books = [
   {
+    "googlePlayId": "-x5DEgAAQBAJ",
+    "googlePlayUrl": "https://play.google.com/store/books/details?id=-x5DEgAAQBAJ",
+    "lynkUrl": "",
+    "title": "CARA MUDAH DAN CEPAT MEMBUAT VIDEO ANIMASI MENGGUNAKAN CLAUDE AKUN FREE",
+    "subtitle": "Panduan Praktis Langkah demi Langkah Hingga Menjadi Video MP4 dan Caption untuk Berbagai Sosial Media yang Siap Diterbitkan",
+    "author": "Isparmo",
+    "pages": 103,
+    "year": 2026,
+    "publication": "Desember 2026",
+    "category": "AI & Teknologi",
+    "publisher": "KAIS (Komunitas AI untuk Semua)",
+    "featured": false,
+    "priceType": "free",
+    "status": "FREE",
+    "resume": "Masih mengira membuat video animasi berdurasi lebih dari 1 menit itu susah, lama, dan butuh biaya langganan mahal? Buku panduan praktis 103 halaman ini membuktikan sebaliknya! Dengan langkah demi langkah yang direkam langsung dari praktik nyata, Anda akan belajar menghasilkan video animasi siap tayang lengkap dengan suara narator, subtitle, hingga caption otomatis untuk 7 media sosial—tanpa berlangganan Claude Pro, tanpa editor video rumit seperti CapCut atau Adobe Premiere, dan tanpa langganan Voice Over berbayar seperti ElevenLabs atau HeyGen. Apa yang akan Anda pelajari di buku ini: • Instalasi custom skill vimo-maker di akun Claude Free secara cepat dan praktis • Alur kerja hemat token 5 tahap + sistem CHECKPOINT untuk melanjutkan proyek lintas chat dan lintas akun (termasuk trik pindah akun cepat tanpa sign out) • Pembuatan Voice Over gratis berkualitas studio di Google AI Studio (lengkap dengan panduan memilih karakter suara dan rumus Style Instructions) • Proses membuat video MP4 siap unduh untuk berbagai rasio: vertikal 9:16 (Reels, TikTok, Shorts), landscape 16:9 (YouTube, presentasi, pelatihan), 4:5, dan 1:1 • Pembuatan caption otomatis siap copy-paste untuk 7 media sosial plus paket turunan (Carousel 4:5 PNG & PDF, Thumbnail, dan Teaser) • Katalog lengkap 51 style animasi vimo-maker, 15 template prompt siap pakai lintas niche, rahasia hook 3 detik, sistem batching 30 hari, 5 model monetisasi, serta 5 lembar kerja praktik (workbook) siap isi. Cocok untuk konten kreator, UMKM, guru, dosen, trainer, marketer, maupun pemula yang ingin memanfaatkan AI sebagai alat bantu produktivitas secara cerdas, cepat, dan hemat biaya.",
+    "tags": [
+      "AI & Teknologi",
+      "Buku Isparmo",
+      "Google Play Books"
+    ],
+    "audience": [
+      "Pembaca Umum",
+      "Profesional"
+    ],
+    "cover": "images/covers/cara-mudah-dan-cepat-membuat-video-animasi-menggunakan-claude-akun-free.webp",
+    "id": "cara-mudah-dan-cepat-membuat-video-animasi-menggunakan-claude-akun-free"
+  },
+  {
     "googlePlayId": "Ik01EgAAQBAJ",
     "googlePlayUrl": "https://play.google.com/store/books/details?id=Ik01EgAAQBAJ",
     "lynkUrl": "",
