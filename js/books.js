@@ -8,6 +8,34 @@
 
 const books = [
   {
+    "googlePlayId": "oypEEgAAQBAJ",
+    "googlePlayUrl": "https://play.google.com/store/books/details?id=oypEEgAAQBAJ",
+    "lynkUrl": "",
+    "title": "The Fast &amp; Easy Way to Create Animated Videos Using Claude Free",
+    "subtitle": "A Step-by-Step Practical Guide to Ready-to-Publish MP4 Videos and Social Media Captions",
+    "author": "Isparmo",
+    "pages": 99,
+    "year": 2026,
+    "publication": "Desember 2026",
+    "category": "AI & Teknologi",
+    "publisher": "KAIS (Komunitas AI untuk Semua)",
+    "featured": false,
+    "priceType": "free",
+    "status": "FREE",
+    "resume": "Think creating animated videos—especially videos longer than one minute—requires expensive monthly subscriptions and hours inside complex editors? This hands-on, step-by-step guide proves you can produce studio-grade animated MP4 videos and complete social media packages using 100% free tools: • No paid Claude Pro subscription required — runs completely on Claude Free • No traditional video editor needed (no CapCut or Adobe Premiere) • No paid Voice Over subscriptions (no ElevenLabs or HeyGen) — uses free Google AI Studio TTS • Works across every format: 9:16 (Reels, TikTok, Shorts), 16:9 (YouTube & courses), 4:5, and 1:1 Inside 14 practical chapters and 5 appendices (with 44 step-by-step English visuals), you will learn: - Installing the custom vimo-maker skill in Claude Free - Running the token-efficient 5-stage workflow with CHECKPOINT-*.md cross-account relay (plus the Aurora: Multi Login trick) - Generating studio-quality English Voice Over for free in Google AI Studio - Rendering ready-to-publish MP4 videos with subtitles (.srt), dynamic typography, SFX, and optional KAIS Bot presenter - Producing ready-to-copy captions for 7 platforms, 8-slide 4:5 carousels, thumbnails, and teasers - Complete catalog of all 51 animation styles, 15 copy-and-paste prompt templates, 15 ready-to-use English VO scripts, 5 workbook sheets, and 5 monetization models (including faceless channels & microstock) Includes exclusive verified-buyer access to the custom vimo-maker-Claude.zip skill package (natively supporting English & Indonesian) in Appendix D.",
+    "tags": [
+      "AI & Teknologi",
+      "Buku Isparmo",
+      "Google Play Books"
+    ],
+    "audience": [
+      "Pembaca Umum",
+      "Profesional"
+    ],
+    "cover": "images/covers/the-fast-amp-easy-way-to-create-animated-videos-using-claude-free.webp",
+    "id": "the-fast-amp-easy-way-to-create-animated-videos-using-claude-free"
+  },
+  {
     "googlePlayId": "-x5DEgAAQBAJ",
     "googlePlayUrl": "https://play.google.com/store/books/details?id=-x5DEgAAQBAJ",
     "lynkUrl": "",
